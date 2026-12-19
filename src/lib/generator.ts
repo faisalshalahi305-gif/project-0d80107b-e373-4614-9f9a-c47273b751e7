@@ -15,9 +15,10 @@ export function calculate(expression:string):number {
    const a=args[0]??0,b=args[1]??0;
    const unary:Record<string,(n:number)=>number>={sqrt:Math.sqrt,cbrt:Math.cbrt,abs:Math.abs,floor:Math.floor,ceil:Math.ceil,round:Math.round};
    if(unary[t]){if(args.length!==1)throw new Error('عدد قيم غير صحيح');return unary[t](a);}
+   if(t==='min'||t==='max'){if(args.length<2)throw new Error('عدد قيم غير صحيح');return t==='min'?Math.min(...args):Math.max(...args);}
    if(args.length!==2)throw new Error('عدد قيم غير صحيح');
    if(t==='compare')return Math.abs(a-b)<1e-8?3:a>b?1:2;
-   if(t==='min')return Math.min(a,b);if(t==='max')return Math.max(a,b);if(t==='mod')return a%b;
+   if(t==='mod')return a%b;
    if(t!=='gcd'&&t!=='lcm')throw new Error('عملية غير مدعومة');
    if(!Number.isSafeInteger(a)||!Number.isSafeInteger(b))throw new Error('أعداد صحيحة مطلوبة');
    let x=Math.abs(a),y=Math.abs(b);while(y){const z=x%y;x=y;y=z;}

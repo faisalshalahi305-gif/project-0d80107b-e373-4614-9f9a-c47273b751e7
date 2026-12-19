@@ -3,22 +3,22 @@
     "capability": "code",
     "source": "GitHub",
     "outcome": "preserve",
-    "status": "in_progress",
-    "next_action": "Copy inspected application"
+    "status": "completed",
+    "next_action": ""
   },
   {
     "capability": "schema",
     "source": "six tables",
     "outcome": "migrate",
-    "status": "in_progress",
-    "next_action": "Create in Lovable Cloud"
+    "status": "completed",
+    "next_action": ""
   },
   {
     "capability": "records",
     "source": "PDF",
     "outcome": "migrate",
     "status": "in_progress",
-    "next_action": "Seed chapter one rules"
+    "next_action": "68 rules seeded; finish lessons 3–7 and exam ranges when credits are available"
   },
   {
     "capability": "auth identities",
@@ -38,15 +38,15 @@
     "capability": "uploaded file bytes",
     "source": "attached book",
     "outcome": "migrate",
-    "status": "in_progress",
-    "next_action": "Private training-books bucket"
+    "status": "completed",
+    "next_action": ""
   },
   {
     "capability": "external providers",
     "source": "Lovable AI Gateway",
     "outcome": "preserve",
-    "status": "in_progress",
-    "next_action": "Verify extraction"
+    "status": "blocked",
+    "next_action": "AI extraction stopped on payment_required; no inference replay"
   },
   {
     "capability": "public endpoints",
@@ -80,8 +80,8 @@
     "capability": "secrets",
     "source": "new Cloud configuration",
     "outcome": "migrate",
-    "status": "in_progress",
-    "next_action": "Do not copy source env"
+    "status": "completed",
+    "next_action": ""
   },
   {
     "capability": "cutover",
