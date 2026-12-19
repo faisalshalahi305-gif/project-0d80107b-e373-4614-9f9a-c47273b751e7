@@ -1,0 +1,100 @@
+[
+  {
+    "capability": "code",
+    "source": "GitHub",
+    "outcome": "preserve",
+    "status": "in_progress",
+    "next_action": "Copy inspected application"
+  },
+  {
+    "capability": "schema",
+    "source": "six tables",
+    "outcome": "migrate",
+    "status": "in_progress",
+    "next_action": "Create in Lovable Cloud"
+  },
+  {
+    "capability": "records",
+    "source": "PDF",
+    "outcome": "migrate",
+    "status": "in_progress",
+    "next_action": "Seed chapter one rules"
+  },
+  {
+    "capability": "auth identities",
+    "source": "not supplied",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Existing user exports if any"
+  },
+  {
+    "capability": "authorization",
+    "source": "owner-scoped policies",
+    "outcome": "preserve",
+    "status": "in_progress",
+    "next_action": "Verify isolated sessions"
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "attached book",
+    "outcome": "migrate",
+    "status": "in_progress",
+    "next_action": "Private training-books bucket"
+  },
+  {
+    "capability": "external providers",
+    "source": "Lovable AI Gateway",
+    "outcome": "preserve",
+    "status": "in_progress",
+    "next_action": "Verify extraction"
+  },
+  {
+    "capability": "public endpoints",
+    "source": "none detected",
+    "outcome": "preserve",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "callbacks",
+    "source": "none detected",
+    "outcome": "preserve",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "webhooks",
+    "source": "none detected",
+    "outcome": "preserve",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "schedules",
+    "source": "unused cron helper only",
+    "outcome": "preserve",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "secrets",
+    "source": "new Cloud configuration",
+    "outcome": "migrate",
+    "status": "in_progress",
+    "next_action": "Do not copy source env"
+  },
+  {
+    "capability": "cutover",
+    "source": "new project",
+    "outcome": "migrate",
+    "status": "in_progress",
+    "next_action": "Publish new site"
+  },
+  {
+    "capability": "verification",
+    "source": "browser and tests",
+    "outcome": "verify",
+    "status": "in_progress",
+    "next_action": "Exercise tests, quiz and results"
+  }
+]
